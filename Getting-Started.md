@@ -16,7 +16,7 @@ Setup
 -----
 Make sure that your Parkitect Game has a subfolder named `pnmods`. This folder will contain all your downloaded mods and the ones you are going to be exporting.
 
-First thing you will do is installing [Unity](https://unity3d.com/)(If you had not already). In Unity you will setup all your mods. 
+First thing you will do is installing [Unity](https://unity3d.com/) (If you had not already). In Unity you will setup all your mods. 
 
 Next you have to import the tool in Unity. 
 
