@@ -1,6 +1,5 @@
 - [Introduction](#introduction)
 - [Setup](#setup)
-- [Programming](#programming)
 
 ---
 
