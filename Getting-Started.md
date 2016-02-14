@@ -10,7 +10,7 @@ Creating your first mod is peanuts. You'll only need a few things.
 * The [HPModLoader]()
 * The [ParkitectNexus Client]()
 * Some Unity knowledge will go a long way
-* Some [Git(Hub) skills]()[Git Intro]()
+* Some [Git(Hub) skills]() [Git Intro]()
 
 Setup
 -----
